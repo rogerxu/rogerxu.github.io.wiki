@@ -1,5 +1,9 @@
 # Atom
 
+## Resources
+
+- [Atom.io](http://atom.io)
+
 ## Keybindings
 
 - `Ctrl+P` - Find files in all projects
