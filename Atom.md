@@ -37,12 +37,15 @@ Word
 
 ## Packages
 
-- activate-power-mode
+- **activate-power-mode**
 - atom-beautify
+- docblockr
 - file-icons
 - git-plus
+- **git-time-machine**
 - highlight-selected
-- minimap
+- **minimap**
 - linter-eslint
-- pigments
+- **pigments**
 - terminal-plus
+- **vim-mode**
