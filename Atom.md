@@ -39,7 +39,7 @@ Word
 
 - **activate-power-mode**
 - atom-beautify
-- **atom-chrome**
+- **atomic-chrome**
 - docblockr
 - file-icons
 - git-plus
