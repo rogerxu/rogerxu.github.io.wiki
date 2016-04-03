@@ -73,13 +73,30 @@ $ npm cache clean
 - bower@1.7.7
 - coffee-script@1.10.0
 - eslint@2.4.0
+- express-generator@4.13.1
 - grunt-cli@1.1.0
 - gulp@3.9.1
 - jade@1.11.0
 - karma-cli@0.1.2
-- npm@3.8.2
+- npm@3.8.5
+- node-dev@3.1.0
 - typescript@1.8.9
 - yo@1.7.0
+
+### Local Packages
+
+#### dependencies
+
+- express@4.13.1
+
+#### devDependencies
+
+- grunt@0.4.5
+- grunt-contrib-clean@1.0.0
+- grunt-contrib-connect@1.0.1
+- grunt-contrib-copy@1.0.0
+- grunt-eslint@18.0.0
+- grunt-openui5@0.8.1
 
 ## Install Package Process
 
