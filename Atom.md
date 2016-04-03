@@ -45,8 +45,8 @@ Word
 - git-plus
 - **git-time-machine**
 - highlight-selected
-- **minimap**
 - linter-eslint
+- **minimap**
 - **pigments**
 - terminal-plus
 - **vim-mode**
