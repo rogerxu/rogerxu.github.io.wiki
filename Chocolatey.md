@@ -67,6 +67,7 @@ $ choco uninstall git
 - mpc-hc
 - nodejs
 - RapidEE
+- SublimeText3
 - teamviewer
 - virtualbox
 - winmerge
