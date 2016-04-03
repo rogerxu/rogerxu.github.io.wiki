@@ -81,3 +81,9 @@ $ npm cache clean
 - typescript@1.8.9
 - yo@1.7.0
 
+## Install Package Process
+
+1. npm install
+2. npm query from registry
+3. Download package to `~/.npm` directory
+4. Extract package to `node_modules` directory
