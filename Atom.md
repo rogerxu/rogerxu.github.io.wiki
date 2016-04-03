@@ -4,36 +4,64 @@
 
 ## Keybindings
 
+### Palettes
 
-### Navigation
+- `Ctrl`+`Shift`+`P` - Command Palette
+- `N/A` - Switch project
+- `Ctrl`+`T` - Find files in current project
+- `Ctrl`+`G` - Go to Line
+- `Ctrl`+`R` - Go to Symbols
+- `Ctrl`+`B` - Show opened files
+- `Ctrl`+`Shift`+`B` - Show modified files since last Git commit
 
-- `alt-\` - Focus in the Tree View
-- `Ctrl+P` - Find files in all projects
-- `Ctrl+T` - Find files in current project
+## General
+
+- `Ctrl`+`` ` `` - Console
+- `Ctrl`+`\` - Toggle Tree View
+- `Ctrl`+`,` - View settings
+- `Alt`+`\` - Focus in the Tree View
 
 ### Selection
 
-File
+#### Word
 
-- `ctrl-shift-home` - Select to top of file
-- `ctrl-shift-end` - Select to bottom of file
+- `Ctrl`+`D` - Select current word
+- `Alt`+`F3` - Select all occurrences
+- `Ctrl`+`Shift`+`←` - Select to beginning of word
+- `Ctrl`+`Shift`+`→` - Select to end of word
 
-Line
+#### Line
 
-- `ctrl-l` - Select current line
-- `shift-home` - Select to beginning of line
-- `shift-end` - Select to end of line
+- `Ctrl`+`L` - Select current line
+- `Shift`+`Home` - Select to beginning of line
+- `Shift`+`End` - Select to end of line
 
-Word
+#### Block
 
-- `ctrl-d` - Select current word
-- `ctrl-shift-left` - Select to beginning of word
-- `ctrl-shift-right` - Select to end of word
+_TBD_
+
+#### File
+
+- `Ctrl`+`Shift`+`Home` - Select to top of file
+- `Ctrl`+`Shift`+`End` - Select to bottom of file
+
+### Edit
+
+#### Text
+
+- `Ctrl`+`K`, `Ctrl`+`U` - Upper case
+- `Ctrl`+`K`, `Ctrl`+`L` - Lower case
+
+#### Line
+
+- `Ctrl`+`Shift`+`D` - Duplicate current line
+- `Ctrl`+`Shift`+`K` - Delete current line
 
 ### Find and Replace
 
-- `ctrl-f` - Find in current buffer
-- `ctrl-shift-f` - Find in project
+- `Ctrl`+`F` - Find in current buffer
+- `Ctrl`+`Shift`+`F` - Find in project
+- `Ctrl`+`F3` - Find current occurrence
 
 ## Packages
 
