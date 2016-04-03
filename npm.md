@@ -72,9 +72,9 @@ $ npm cache clean
 
 - bower@1.7.7
 - coffee-script@1.10.0
-- eslint@2.4.0
+- eslint@2.6.0
 - express-generator@4.13.1
-- grunt-cli@1.1.0
+- grunt-cli@1.2.0
 - gulp@3.9.1
 - jade@1.11.0
 - karma-cli@0.1.2
@@ -82,6 +82,7 @@ $ npm cache clean
 - node-dev@3.1.0
 - typescript@1.8.9
 - yo@1.7.0
+
 
 ### Local Packages
 
