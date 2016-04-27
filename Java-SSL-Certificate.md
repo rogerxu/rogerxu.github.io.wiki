@@ -1,5 +1,15 @@
 [No more 'unable to find valid certification path to requested target' | Natural Order Development](http://nodsw.com/blog/leeland/2006/12/06-no-more-unable-find-valid-certification-path-requested-target)
 
+[unable to find valid certification path to requested target (GC - Garbage Collection? GotCha?)](https://blogs.oracle.com/gc/entry/unable_to_find_valid_certification)
+
 ```sh
 $ java InstallCert ecc.fedora.redhat.com
+Enter certificate to add to trusted keystore or 'q' to quit: [1]
 ```
+
+```sh
+Added certificate to keystore 'jssecacerts' using alias
+'ecc.fedora.redhat.com-1'
+```
+
+It displayed the complete certificate and then added it to a Java KeyStore 'jssecacerts' in the current directory. To use it in your program, either configure JSSE to use it as its trust store (as explained in the documentation) or copy it into your `$JAVA_HOME/jre/lib/security` directory. If you want all Java applications to recognize the certificate as trusted and not just JSSE, you could also overwrite the `cacerts` file in that directory.
