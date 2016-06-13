@@ -289,30 +289,10 @@ module.exports = function(grunt) {
 	grunt.loadNpmTasks('grunt-openui5');
 	grunt.loadNpmTasks('grunt-karma');
 
-	// Server task
-	grunt.registerTask('serve', function(target) {
-		grunt.task.run('openui5_connect:' + (target || 'src') + ':keepalive');
-	});
-
-	// Linting task
-	grunt.registerTask('lint', ['eslint']);
-
-	// Build task
-	grunt.registerTask('build', ['openui5_preload', 'copy']);
-
 	// Test tasks
 	grunt.registerTask('unitTests', ['openui5_connect:src', 'karma:unitTests']);
 	grunt.registerTask('unitTests-ci', ['openui5_connect:src', 'karma:unitTests-ci']);
 	grunt.registerTask('integrationTests', ['openui5_connect:src', 'karma:integrationTests']);
 	grunt.registerTask('integrationTests-ci', ['openui5_connect:src', 'karma:integrationTests-ci']);
-
-	// Default task
-	grunt.registerTask('default', [
-		'lint',
-		'clean',
-		'build',
-		'serve:dist'
-	]);
 };
-
 ```
