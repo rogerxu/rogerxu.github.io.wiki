@@ -153,6 +153,30 @@ proxies: {
 
 ## Grunt
 
+[karma-runner/grunt-karma: Grunt plugin for Karma.](https://github.com/karma-runner/grunt-karma)
+
+### Install
+
+```sh
+$ npm install karma --save-dev
+$ npm install grunt-karma --save-dev
+```
+
+### Config
+
+Example
+
+```javascript
+karma: {
+  unit: {
+    files: [
+      { src: ['test/**/*.js'], served: true },
+      { src: ['lib/**/*.js'], served: true, included: false }
+    ]
+  }
+}
+```
+
 `Gruntfile.js`
 
 ```javascript
