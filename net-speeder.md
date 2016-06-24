@@ -1,8 +1,6 @@
 [net-speeder](https://github.com/snooda/net-speeder)
 
-## Install
-
-### yum
+## yum
 
 Fix `yum` repository
 
@@ -18,7 +16,7 @@ remark out baseurl
 $ yum install -y deltarpm
 ```
 
-### Python
+## Python
 
 Upgrade python
 
@@ -27,7 +25,7 @@ $ yum update -y python
 $ python --version
 ```
 
-### pip
+## pip
 
 Install `pip`
 
@@ -37,7 +35,7 @@ $ python get-pip.py
 $ pip --version
 ```
 
-### Shadowsocks
+## Shadowsocks
 
 Install `shadowsocks`
 
@@ -75,7 +73,7 @@ $ ssserver -c /etc/shadowsocks.json -d start
 $ ssserver -c /etc/shadowsocks.json -d stop
 ```
 
-### Speedtest
+## Speedtest
 
 Install speedtest
 
@@ -91,7 +89,7 @@ Test network speed
 $ speedtest --server=5083
 ```
 
-### EPEL
+## EPEL
 
 epel: https://fedoraproject.org/wiki/EPEL/zh-cn
 
@@ -107,14 +105,14 @@ Install dependencies
 $ yum install libnet libpcap libnet-devel libpcap-devel
 ```
 
-### net-speeder
+## net-speeder
 
 ```sh
 $ wget https://github.com/snooda/net-speeder/archive/master.zip
 $ unzip master.zip
 ```
 
-#### Build
+### Build
 
 Build with Linux Cooked interface (venetX, OpenVZ):
 
@@ -132,7 +130,7 @@ $ sh build.sh
 $ cp net_speeder /usr/bin
 ```
 
-#### Run
+### Run
 
 Run
 
