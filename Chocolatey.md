@@ -1,6 +1,7 @@
 [Chocolatey Gallery](https://chocolatey.org/)
 
 ## Commands
+
 ### List
 
 List installed packages
@@ -50,12 +51,14 @@ $ choco uninstall git
 ## Packages
 
 - 7zip
+- aria2
 - Atom
 - calibre
 - chocolatey
 - citrix-receiver
 - Everything
 - f.lux
+- ffmpeg
 - flashplayerplugin
 - foobar2000
 - FreeDownloadManager
@@ -63,12 +66,16 @@ $ choco uninstall git
 - gitextensions
 - GoogleChrome
 - jdk
+- megui
 - MobaXTerm
 - mpc-hc
 - nodejs
+- p4v
+- python2
 - RapidEE
 - SublimeText3
 - teamviewer
+- youtube-dl
 - virtualbox
 - winmerge
 - winrar
